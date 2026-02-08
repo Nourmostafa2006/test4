@@ -1,4 +1,4 @@
-let items = ['pray' , 'study' , 'read', 'cook'];
+let items = [];
 
 function addItem(){
     let newItem = prompt('enter your item');
